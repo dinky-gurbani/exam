@@ -1,0 +1,20 @@
+[
+  {
+    "question": "What does HTTP stand for?",
+    "option1": "HyperText Transfer Protocol",
+    "option2": "HyperText Transmission Protocol",
+    "option3": "HyperText Transfer Program",
+    "option4": "Hyperlink Transfer Protocol",
+    "correctAnswer": "HyperText Transfer Protocol",
+    "subject": "Web Development"
+  },
+  {
+    "question": "Which tag is used for linking in HTML?",
+    "option1": "<a>",
+    "option2": "<link>",
+    "option3": "<href>",
+    "option4": "<script>",
+    "correctAnswer": "<a>",
+    "subject": "Web Development"
+  }
+]
